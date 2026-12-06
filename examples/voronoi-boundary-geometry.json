@@ -1,0 +1,8 @@
+{
+ "op": "panel",
+ "id": "main",
+ "kind": "vector",
+ "headline": "The Charging Station Boundary Is Halfway Between",
+ "height": 520,
+ "program": "const A=[260,312], B=[740,312], P=[500,172]; fig.rect({x:65,y:76,width:435,height:348,fill:colors.blue.fill}); fig.rect({x:500,y:76,width:435,height:348,fill:colors.teal.fill}); fig.rect({x:65,y:76,width:870,height:348,fill:'none',stroke:colors.neutral.ink,rx:0}); fig.line([500,76],[500,424],colors.purple,4); fig.text(500,47,'Nearest-Station Boundary',25,colors.purple,'middle','bold'); fig.text(260,109,'Closer to A',24,colors.blue,'middle','bold'); fig.text(740,109,'Closer to B',24,colors.teal,'middle','bold'); fig.guide(A,B,colors.neutral); fig.line(A,P,colors.blue,3); fig.line(B,P,colors.teal,3); fig.line([372,230],[382,248],colors.blue,3); fig.line([618,248],[628,230],colors.teal,3); fig.path([[479,312],[479,291],[500,291]],colors.purple,'none',2); fig.circle(500,312,5,colors.purple); fig.circle(...P,8,colors.purple); fig.text(519,157,'$P$: equally far from both',21,colors.purple,'start','bold'); fig.circle(...A,13,colors.blue); fig.circle(...B,13,colors.teal); fig.text(260,354,'Station A',23,colors.blue,'middle','bold'); fig.text(740,354,'Station B',23,colors.teal,'middle','bold'); fig.text(487,346,'Midpoint',18,colors.purple,'end'); fig.text(500,464,'The boundary crosses the station segment at its midpoint and at a right angle.',21,colors.black,'middle'); fig.text(500,494,'Nearest is measured by straight-line distance.',17,colors.neutral,'middle');"
+}

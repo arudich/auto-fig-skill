@@ -1,0 +1,16 @@
+# Examples to Flag in Review
+
+These examples show how to connect a visible problem to a concrete edit.
+
+| Flag | Why It Matters | Suggested Edit |
+| --- | --- | --- |
+| **“Find the Answer in Four Checks”** heads a slide about binary search. | The headline gives the example’s result before identifying the algorithm or lesson. | Use **“Binary Search Halves the Remaining Range.”** Put **“Found on Check 4”** beside the final row and make **“Find 62”** a prominent task above the example. |
+| **“What Happens to Heat After Each Exchange?”** appears below a title that already says how heat spreads. | A sentence-length subtitle repeats the title and delays the first visual. | Omit it. If the interpretation depends on the setup, use a short qualifier such as **“Two Clusters With Equal Edge Weights.”** |
+| A network appears once, followed by a box listing which nodes changed temperature. | The reader has to map the values back onto the first network to see where heat moved. | Show the updated network at the same positions. Mark the changed temperatures in place and keep a shared temperature scale. |
+| An array shows a midpoint and a separate paragraph says which half to keep. | The reader has to translate the paragraph into a range of cells. | Put the comparison at the midpoint. Bracket the surviving cells and label the bracket briefly. |
+| A Fourier diagram highlights two outputs in purple and labels the formula and plot separately. | The reader has to guess what the colored outputs refer to and which terms they share. | Introduce the output symbol beside the plot. Use matching names and colors for the shared terms and carry those encodings into each output. |
+| Two methods report their check counts in different locations, and one worst-case label nearly touches the bottom edge. | The outcomes look unrelated, and the general comparison gets too little emphasis. | Align and style both check-count results alike. Give both worst-case costs a second matching treatment and space below the labels. |
+| A key spells out event types in three faint sentences. A green line marks the unfavorable outcome. | The key is hard to scan, and the accent implies the opposite evaluation. | Pair actual event shapes with short, legible labels. Use a neutral accent for attention or a clear adverse cue when the evaluation matters. |
+| A wide overview and a zoomed copy show the same relationship. | The reader spends time reconciling scales without learning anything additional. | Give the close view the space when it tells the full story. Keep both scales when the overview supplies a meaningful denominator, setting, or connection. |
+| A chart overlays its strongest conclusion on a busy curve. The equation below displays literal formatting commands. | The reader has to disentangle the label from the marks and decode the notation. | Reserve a clear label lane or use a short leader. Set the expression as legible math and inspect it in the finished figure. |
+| A panel gives a percentage for a selected group without showing its denominator. | The reader can read the number but cannot tell what proportion it represents. | Place the count and its reference total beside the mark, or align it to a visibly labeled common scale. |
